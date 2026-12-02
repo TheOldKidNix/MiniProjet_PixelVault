@@ -32,7 +32,7 @@ d'une boutique de jeux vidéo.
 
 ## Notions utilisées
 
-Voir [NOTIONS.md](NOTIONS.md) pour les explications simples, les questions probables et les réponses.
+Voir [NOTIONS.md](NOTIONS.md) pour les explications simples des notions.
 
 héritage, classes abstraites, interface, encapsulation, polymorphisme,
 surcharge, redéfinition, Scanner, exceptions, ArrayList, HashMap.
