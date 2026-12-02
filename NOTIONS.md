@@ -172,3 +172,9 @@ Parce que chaque produit doit donner son propre type : `Jeu` retourne « Jeu »,
 
 **Quel est le rôle de `Magasin` et celui de `Main` ?**
 `Magasin` contient les collections et les opérations (ajouter, chercher, vendre, statistiques). `Main` gère l'affichage du menu, la saisie et les appels à `Magasin`.
+
+**Pourquoi n'y a-t-il pas de classe `Vente` ?**
+Pour garder le projet minimal : `Magasin.vendre()` calcule le montant, met à jour le stock, les points du client et le chiffre d'affaires. Une classe `Vente` serait la prochaine amélioration pour garder un historique détaillé.
+
+**Pourquoi l'interface `Vendable` ne contient-elle que `getPrix()` ?**
+C'est le minimum du contrat : tout objet vendable doit pouvoir donner son prix. On pourrait ajouter d'autres méthodes plus tard sans changer les classes qui l'implémentent déjà.
