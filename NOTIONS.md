@@ -1,4 +1,4 @@
-# Notions du projet — PixelVault
+# Notions du projet : PixelVault
 
 Explications simples, avec l'endroit du code et la raison d'utilisation.
 
