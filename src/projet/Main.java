@@ -18,10 +18,10 @@ public class Main {
 
     static void initialiserDonnees(Magasin magasin) {
         magasin.ajouterProduit(new Jeu("J001", "Elden Ring", 249, 10, "PC", "RPG"));
-        magasin.ajouterProduit(new Jeu("J002", "Zelda: Tears of the Kingdom", 299, 6, "Switch", "Aventure"));
-        magasin.ajouterProduit(new Jeu("J003", "EA Sports FC 26", 219, 20, "PS5"));
+        magasin.ajouterProduit(new Jeu("J002", "Zelda", 299, 6, "Switch", "Aventure"));
+        magasin.ajouterProduit(new Jeu("J003", "FC 26", 219, 20, "PS5"));
         magasin.ajouterProduit(new Console("C001", "PlayStation 5", 2199, 4, "Sony", 825));
-        magasin.ajouterProduit(new Console("C002", "Nintendo Switch OLED", 1499, 8, "Nintendo", 64));
+        magasin.ajouterProduit(new Console("C002", "Nintendo Switch", 1499, 8, "Nintendo", 64));
 
         magasin.ajouterClient(new Client("ahmed@mail.com", "Ben Ali", "Ahmed"));
         magasin.ajouterClient(new Client("sonia@mail.com", "Trabelsi", "Sonia"));
