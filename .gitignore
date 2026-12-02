@@ -1,0 +1,13 @@
+build/
+bin/
+out/
+*.class
+
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+
+.DS_Store
