@@ -186,7 +186,7 @@ public class Main {
         if (produit == null) {
             System.out.println("Aucun produit trouvé.");
         } else {
-            System.out.println(produit);
+            produit.afficherInformations();
         }
     }
 

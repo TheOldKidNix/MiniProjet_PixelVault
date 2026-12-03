@@ -47,6 +47,10 @@ public abstract class Personne {
 
     public abstract String getRole();
 
+    public void afficherInformations() {
+        System.out.println(this);
+    }
+
     @Override
     public String toString() {
         return getRole() + " : " + prenom + " " + nom + " (" + email + ")";

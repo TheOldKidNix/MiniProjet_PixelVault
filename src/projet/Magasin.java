@@ -64,7 +64,7 @@ public class Magasin {
             return;
         }
         for (Produit produit : produits) {
-            System.out.println(produit);
+            produit.afficherInformations();
         }
     }
 
@@ -91,7 +91,7 @@ public class Magasin {
             return;
         }
         for (Client client : clients) {
-            System.out.println(client);
+            client.afficherInformations();
         }
     }
 
@@ -105,7 +105,7 @@ public class Magasin {
             return;
         }
         for (Employe employe : employes) {
-            System.out.println(employe);
+            employe.afficherInformations();
         }
     }
 

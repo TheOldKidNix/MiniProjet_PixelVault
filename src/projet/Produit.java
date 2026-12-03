@@ -61,6 +61,10 @@ public abstract class Produit implements Vendable {
 
     public abstract String getType();
 
+    public void afficherInformations() {
+        System.out.println(this);
+    }
+
     @Override
     public String toString() {
         return "[" + reference + "] " + getType() + " - " + titre + " - "
